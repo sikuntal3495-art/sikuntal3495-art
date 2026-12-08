@@ -1,86 +1,40 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100:F107A3&height=200&section=header&text=KUNTAL%20SI&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20AI%20%7C%20ML%20Engineer&descAlignY=55&descSize=20"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090979,50:00D4FF,100:7B2FF7&text=KUNTAL%20SI&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20ENGINEER&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Python+Developer;Machine+Learning+Enthusiast;Deep+Learning+Explorer;Building+Intelligent+Solutions"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Solutions;Exploring+Deep+Learning;Python+%7C+Machine+Learning;Turning+Data+Into+Intelligence" />
 
 </div>
 
 ---
 
+<img align="right" width="340" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
+
 ## 👨‍💻 About Me
 
-- 🎓 BCA Student | Adamas University
-- 🤖 Aspiring AI & Machine Learning Engineer
-- 🐍 Python Developer
-- 🧠 Exploring CNNs, LSTMs & Transformers
-- 📊 Interested in Data Science and Predictive Analytics
-- 🚀 Learning by building real-world projects
+🎓 BCA Student at Adamas University
 
-## ⚡ Tech Stack
+🤖 Aspiring AI & Machine Learning Engineer
+
+🐍 Python Developer
+
+🧠 Exploring CNNs, LSTMs & Transformers
+
+📊 Interested in Predictive Analytics
+
+🚀 Building practical AI/ML projects
+
+<br clear="right"/>
+
+---
+
+## ⚡ TECHNOLOGY UNIVERSE
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,c,cpp,mysql,tensorflow,pytorch,git,github,vscode&perline=5"/>
 
-</div>
+<br/><br/>
 
-## 📈 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sikuntal3495-art&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sikuntal3495-art&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=sikuntal3495-art&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sikuntal3495-art&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</div>
-
-## 🚀 Featured Projects
-
-| Project | Technology |
-|---|---|
-| 🌪️ Cyclone Route Prediction | LSTM |
-| 🧠 Brain Tumor Detection | CNN |
-| 🌊 Flood Prediction | XGBoost, FastAPI |
-| 🎬 Movie Recommendation | NLP, Cosine Similarity |
-| 📊 Customer Segmentation | KMeans, PCA |
-| 🌦️ Weather Prediction | Machine Learning |
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/sikuntal3495-art">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-</div>
-
-<div align="center">
-
-### 💜 DREAM BIG • CODE SMART • BUILD THE FUTURE
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:7B2FF7,100:F107A3&height=120&section=footer"/>
-
-</div>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the
